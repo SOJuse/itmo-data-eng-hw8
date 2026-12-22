@@ -1,0 +1,13 @@
+[project]
+name = "dz8-analysis"
+version = "0.1.0"
+description = "ДЗ8: разбор ответов decision model из ДЗ7 и экономия вызовов на повторных публикациях, вариант 8 (Frontend)"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "pandas==2.2.3",
+    "pyarrow==19.0.1",
+    "nbconvert==7.16.6",
+    "nbclient==0.10.2",
+    "ipykernel==6.29.5",
+    "nbformat==5.10.4",
+]
